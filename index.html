@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NVR Creations | Film Production &amp; Entertainment Media</title>
+  <meta name="description" content="NVR Creations — Film Production &amp; Entertainment Media in Kodambakkam, Chennai. Reel • Real • Royal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #050507;
+      --surface: #0e0f14;
+      --card: #14161e;
+      --gold: #d4af37;
+      --gold-bright: #f2c94c;
+      --red: #d91e2a;
+      --blue: #1b75e8;
+      --text: #f5f5f7;
+      --muted: #b0b3bd;
+      --border: rgba(212, 175, 55, 0.25);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(5, 5, 7, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      max-width: 1180px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
+    .brand img {
+      width: 46px; height: 46px; border-radius: 50%; object-fit: cover;
+      border: 1.5px solid var(--gold);
+    }
+    .brand-name { font-family: 'Montserrat', sans-serif; font-weight: 800; letter-spacing: 0.08em; font-size: 1rem; color: var(--gold-bright); }
+    .nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--gold-bright); }
+    .lang-switch { display: flex; gap: 6px; }
+    .lang-switch button {
+      background: transparent; border: 1px solid var(--border); color: var(--muted);
+      padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 0.8rem; font-weight: 600;
+    }
+    .lang-switch button.active, .lang-switch button:hover {
+      background: var(--gold); color: #050507; border-color: var(--gold);
+    }
+    .hero {
+      position: relative; overflow: hidden; padding: 84px 20px 72px; text-align: center;
+      background:
+        radial-gradient(circle at 18% 35%, rgba(217, 30, 42, 0.22), transparent 45%),
+        radial-gradient(circle at 82% 35%, rgba(27, 117, 232, 0.22), transparent 45%),
+        linear-gradient(180deg, #050507 0%, #0d0e13 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-logo {
+      width: 210px; max-width: 62vw; height: auto; border-radius: 50%;
+      border: 2px solid var(--gold); box-shadow: 0 0 40px rgba(212, 175, 55, 0.28);
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-family: 'Montserrat', sans-serif; font-size: clamp(2rem, 5vw, 3.3rem);
+      font-weight: 900; letter-spacing: 0.06em; color: var(--gold-bright); margin-bottom: 10px;
+    }
+    .tagline { letter-spacing: 0.22em; text-transform: uppercase; color: var(--text); font-weight: 600; margin-bottom: 16px; }
+    .hero p { max-width: 680px; margin: 0 auto 28px; color: var(--muted); }
+    .cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 12px 24px; border-radius: 8px; text-decoration: none;
+      font-weight: 700; font-size: 0.92rem; transition: transform 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-gold { background: linear-gradient(135deg, var(--gold-bright), var(--gold)); color: #050507; }
+    .btn-outline { border: 1px solid var(--gold); color: var(--gold-bright); }
+    main { max-width: 1180px; margin: 0 auto; padding: 56px 20px; }
+    section { margin-bottom: 64px; }
+    .section-title {
+      font-family: 'Montserrat', sans-serif; font-size: 1.55rem; color: var(--gold-bright);
+      margin-bottom: 8px;
+    }
+    .section-sub { color: var(--muted); margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px;
+    }
+    .card h3 { color: var(--gold-bright); font-family: 'Montserrat', sans-serif; font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .badge {
+      display: inline-block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--gold-bright); border: 1px solid var(--border);
+      padding: 3px 9px; border-radius: 999px; margin-bottom: 12px;
+    }
+    .contact-box {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px;
+    }
+    .contact-item strong { display: block; color: var(--gold-bright); font-size: 0.85rem; text-transform: uppercase; margin-bottom: 4px; }
+    footer {
+      border-top: 1px solid var(--border); padding: 28px 20px; text-align: center;
+      color: var(--muted); font-size: 0.88rem; background: #050507;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#top">
+        <img src="1000341607_2.png" alt="NVR Creations Logo" />
+        <span class="brand-name">NVR CREATIONS</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="lang-switch" aria-label="Language switcher">
+        <button type="button" class="active" data-lang="en">EN</button>
+        <button type="button" data-lang="te">తెలుగు</button>
+        <button type="button" data-lang="ta">தமிழ்</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <img class="hero-logo" src="1000341607_2.png" alt="NVR Creations Official Emblem" />
+    <h1>NVR CREATIONS</h1>
+    <div class="tagline">REEL • REAL • ROYAL</div>
+    <p data-i18n="hero_desc">Film Production &amp; Entertainment Media house based in Kodambakkam, Chennai — crafting theatrical stories, commercial campaigns, and visual identities.</p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="#projects" data-i18n="cta_slate">Explore Slate</a>
+      <a class="btn btn-outline" href="#contact" data-i18n="cta_contact">Production Desk</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="about">
+      <h2 class="section-title" data-i18n="about_title">About Us</h2>
+      <p class="section-sub" data-i18n="about_desc">Led by Proprietor, Producer &amp; Director N. Sai Kumar, NVR Creations delivers high-impact cinema, commercials, and creative production across South India.</p>
+    </section>
+
+    <section id="services">
+      <h2 class="section-title" data-i18n="services_title">Core Services</h2>
+      <p class="section-sub" data-i18n="services_sub">End-to-end production capabilities from script development to final release.</p>
+      <div class="grid">
+        <div class="card">
+          <span class="badge">Cinema</span>
+          <h3 data-i18n="srv_1_t">Feature &amp; Short Films</h3>
+          <p data-i18n="srv_1_d">Narrative development, casting coordination, line production, and theatrical finishing.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Brand Media</span>
+          <h3 data-i18n="srv_2_t">Commercials &amp; Promos</h3>
+          <p data-i18n="srv_2_d">High-contrast ad films, launch teasers, and social campaign kits.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Post &amp; Identity</span>
+          <h3 data-i18n="srv_3_t">DI, Sound &amp; Packaging</h3>
+          <p data-i18n="srv_3_d">Color grading, trailer cutdowns, key art direction, and release assets.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title" data-i18n="projects_title">Projects &amp; Slate</h2>
+      <p class="section-sub" data-i18n="projects_sub">Official public showcase slate (view-only).</p>
+      <div class="grid">
+        <div class="card">
+          <span class="badge">In Development</span>
+          <h3>Project Alpha — Theatrical Feature</h3>
+          <p data-i18n="prj_1_d">Script lock and pre-production planning underway.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Casting Open</span>
+          <h3>Anthology &amp; Digital Originals</h3>
+          <p data-i18n="prj_2_d">Audition schedules and call sheets managed via production desk.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Brand Reel</span>
+          <h3>NVR Studio Intro &amp; Campaigns</h3>
+          <p data-i18n="prj_3_d">Signature black-and-gold production identity and launch reels.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title" data-i18n="contact_title">Contact &amp; Studio</h2>
+      <div class="contact-box">
+        <div class="contact-item">
+          <strong>Proprietor / Producer &amp; Director</strong>
+          N. Sai Kumar
+        </div>
+        <div class="contact-item">
+          <strong>Phone</strong>
+          +91 90421 31606
+        </div>
+        <div class="contact-item">
+          <strong>Email</strong>
+          nvrcreations2024@gmail.com
+        </div>
+        <div class="contact-item">
+          <strong>Address</strong>
+          Old No. 65A, New No. 66, South Sivan Kovil Street, Kodambakkam, Chennai - 600024
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 NVR Creations • REEL • REAL • ROYAL • Public View-Only Edition
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        nav_about: "About", nav_services: "Services", nav_projects: "Projects", nav_contact: "Contact",
+        hero_desc: "Film Production & Entertainment Media house based in Kodambakkam, Chennai — crafting theatrical stories, commercial campaigns, and visual identities.",
+        cta_slate: "Explore Slate", cta_contact: "Production Desk",
+        about_title: "About Us",
+        about_desc: "Led by Proprietor, Producer & Director N. Sai Kumar, NVR Creations delivers high-impact cinema, commercials, and creative production across South India.",
+        services_title: "Core Services", services_sub: "End-to-end production capabilities from script development to final release.",
+        srv_1_t: "Feature & Short Films", srv_1_d: "Narrative development, casting coordination, line production, and theatrical finishing.",
+        srv_2_t: "Commercials & Promos", srv_2_d: "High-contrast ad films, launch teasers, and social campaign kits.",
+        srv_3_t: "DI, Sound & Packaging", srv_3_d: "Color grading, trailer cutdowns, key art direction, and release assets.",
+        projects_title: "Projects & Slate", projects_sub: "Official public showcase slate (view-only).",
+        prj_1_d: "Script lock and pre-production planning underway.",
+        prj_2_d: "Audition schedules and call sheets managed via production desk.",
+        prj_3_d: "Signature black-and-gold production identity and launch reels.",
+        contact_title: "Contact & Studio"
+      },
+      te: {
+        nav_about: "గురించి", nav_services: "సేవలు", nav_projects: "ప్రాజెక్టులు", nav_contact: "సంప్రదించండి",
+        hero_desc: "చెన్నై (కోడంబాక్కం) కేంద్రంగా పనిచేసే ఫిల్మ్ ప్రొడక్షన్ & ఎంటర్‌టైన్‌మెంట్ మీడియా సంస్థ — సినిమాలు, ప్రచారాలు, బ్రాండ్ విజువల్స్.",
+        cta_slate: "ప్రాజెక్టులు చూడండి", cta_contact: "ప్రొడక్షన్ డెస్క్",
+        about_title: "మా గురించి",
+        about_desc: "ప్రొప్రయిటర్, ప్రొడ్యూసర్ & డైరెక్టర్ N. సాయి కుమార్ నేతృత్వంలో NVR Creations దక్షిణాదిలో నాణ్యమైన సినిమాలు మరియు మీడియా సేవలు అందిస్తోంది.",
+        services_title: "ప్రధాన సేవలు", services_sub: "కథా అభివృద్ధి నుండి విడుదల వరకు పూర్తి ప్రొడక్షన్ సేవలు.",
+        srv_1_t: "ఫీచర్ & షార్ట్ ఫిల్మ్స్", srv_1_d: "కథా రూపకల్పన, కాస్టింగ్, లైన్ ప్రొడక్షన్ మరియు థియేట్రికల్ ఫినిషింగ్.",
+        srv_2_t: "కమర్షియల్స్ & ప్రోమోలు", srv_2_d: "యాడ్ ఫిల్మ్స్, లాంచ్ టీజర్లు మరియు సోషల్ మీడియా కిట్‌లు.",
+        srv_3_t: "DI, సౌండ్ & ప్యాకేజింగ్", srv_3_d: "కలర్ గ్రేడింగ్, ట్రైలర్ కట్‌లు, కీ ఆర్ట్ మరియు రిలీజ్ అసెట్స్.",
+        projects_title: "ప్రాజెక్టులు & స్లేట్", projects_sub: "అధికారిక పబ్లిక్ ప్రదర్శన (కేవలం వీక్షణ మాత్రమే).",
+        prj_1_d: "స్క్రిప్ట్ మరియు ప్రీ-ప్రొడక్షన్ పనులు జరుగుతున్నాయి.",
+        prj_2_d: "ఆడిషన్ షెడ్యూల్స్ మరియు కాల్ షీట్స్ ప్రొడక్షన్ డెస్క్ ద్వారా నిర్వహణ.",
+        prj_3_d: "బ్లాక్ & గోల్డ్ ప్రొడక్షన్ గుర్తింపు మరియు లాంచ్ రీల్స్.",
+        contact_title: "సంప్రదింపు & స్టూడియో"
+      },
+      ta: {
+        nav_about: "எங்களை பற்றி", nav_services: "சேவைகள்", nav_projects: "திட்டங்கள்", nav_contact: "தொடர்பு",
+        hero_desc: "சென்னை கோடம்பாக்கத்தை மையமாகக் கொண்ட திரைப்படத் தயாரிப்பு மற்றும் ஊடக நிறுவனம்.",
+        cta_slate: "திட்டங்கள்", cta_contact: "தொடர்பு கொள்ள",
+        about_title: "எங்களை பற்றி",
+        about_desc: "உரிமையாளர், தயாரிப்பாளர் & இயக்குநர் N. சாய் குமார் தலைமையில் NVR Creations தரமான படைப்புகளை வழங்குகிறது.",
+        services_title: "முக்கிய சேவைகள்", services_sub: "கதை உருவாக்கம் முதல் வெளியீடு வரை முழுமையான தயாரிப்பு.",
+        srv_1_t: "திரைப்படங்கள் & குறும்படங்கள்", srv_1_d: "கதை வடிவமைப்பு, நடிகர் தேர்வு, தயாரிப்பு ஒருங்கிணைப்பு.",
+        srv_2_t: "விளம்பரங்கள் & டீசர்கள்", srv_2_d: "விளம்பரப் படங்கள், அறிமுக டீசர்கள் மற்றும் சமூக ஊடக தொகுப்புகள்.",
+        srv_3_t: "DI, ஒலி & வடிவமைப்பு", srv_3_d: "கலர் கிரேடிங், டிரெய்லர் கட்ஸ் மற்றும் வெளியீட்டு வடிவமைப்புகள்.",
+        projects_title: "திட்டங்கள்", projects_sub: "அதிகாரப்பூர்வ பொது பார்வை (View-Only).",
+        prj_1_d: "கதை இறுதி மற்றும் தயாரிப்புக்கு முந்தைய பணிகள் நடைபெறுகின்றன.",
+        prj_2_d: "கலந்துரையாடல் மற்றும் கால் ஷீட் மேலாண்மை.",
+        prj_3_d: "கருப்பு & தங்கம் தயாரிப்பு அடையாளம்.",
+        contact_title: "தொடர்பு & ஸ்டுடியோ"
+      }
+    };
+
+    document.querySelectorAll('.lang-switch button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.documentElement.lang = lang;
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.dataset.i18n;
+          if (translations[lang] && translations[lang][key]) {
+            el.textContent = translations[lang][key];
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
